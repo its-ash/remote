@@ -15,7 +15,7 @@
     <uses-feature android:name="android.hardware.bluetooth" android:required="true"/>
 
     <application
-        android:label="Clicker"
+        android:label="Remote"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"

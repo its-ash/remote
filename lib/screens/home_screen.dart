@@ -103,7 +103,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
         void openHosts() => _goTo(0);
         return UiScaffold(
           appBar: UiAppBar(
-            title: 'Clicker',
+            title: 'Remote',
             subtitle: subtitle,
             actions: [UiIconButton(Icons.settings_rounded, tooltip: 'Settings', onPressed: _openSettings)],
           ),

@@ -1,4 +1,4 @@
-STORE_ID := clicker
+STORE_ID := remote
 
 .PHONY: run build clean test test-native
 
@@ -22,4 +22,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
+EXTRA_ASSETS := dist/clicker.apk
+RELEASE_DEPS := legacy-asset
+
+legacy-asset:
+	@mkdir -p dist && cp "$(APK)" dist/clicker.apk
+
 include store.mk

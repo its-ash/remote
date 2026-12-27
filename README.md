@@ -1,8 +1,8 @@
-# Clicker
+# Remote
 
 Your phone as a Bluetooth keyboard, touchpad and presentation remote.
 
-**[Website](https://clicker.itsash.in)** · **[Download APK](https://github.com/its-ash/clicker/releases/latest/download/clicker.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://remote.itsash.in)** · **[Download APK](https://github.com/its-ash/remote/releases/latest/download/remote.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -12,12 +12,12 @@ Your phone as a Bluetooth keyboard, touchpad and presentation remote.
 - Presenter: big Next and Previous, Start (F5), End (Esc), Black screen (B), phone volume keys as Next / Previous, optional timer.
 - Media: play / pause, next, previous, volume up / down, mute.
 - Remembers the last host and reconnects by itself. A notification keeps the link alive while connected.
-- Needs a phone that supports Bluetooth HID device mode; Clicker says so clearly when yours does not.
+- Needs a phone that supports Bluetooth HID device mode; Remote says so clearly when yours does not.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Clicker from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/clicker/releases/latest/download/clicker.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Remote from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/remote/releases/latest/download/remote.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 9 or newer.
 
@@ -37,7 +37,7 @@ make deploy       # bump version, build, tag, push, GitHub release (see store.mk
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `clicker.apk`. Ash Store and the website pick up the new
+a GitHub release with `remote.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

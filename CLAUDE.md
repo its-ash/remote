@@ -1,4 +1,4 @@
-# Clicker (package: clicker / com.itsash.clicker)
+# Remote (package: clicker / com.itsash.clicker)
 
 Phone as a Bluetooth keyboard, mouse/touchpad and presentation remote for a laptop, tablet or TV, using
 Android's `BluetoothHidDevice` (minSdk 28). Kotlin owns the HID link; Flutter is the UI
@@ -51,9 +51,9 @@ lastName, autoReconnect`) on every change. Keep key/usage constants in `HidRepor
 
 ## Release (Ash Store)
 
-- `store.json` (id `clicker`, repo its-ash/clicker), `store.mk`, `index.html` + `CNAME` (`clicker.itsash.in`).
+- `store.json` (id `clicker`, repo its-ash/remote), `store.mk`, `index.html` + `CNAME` (`remote.itsash.in`).
   See `../ash-store/store-kit/STORE.md`.
-- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `clicker.apk` ->
+- `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with `remote.apk` ->
   topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync` at the
   workspace root.
